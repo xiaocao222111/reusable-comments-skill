@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用评论功能"
+  short_description: "复用评论、回复、图片、表情和折叠回复"
+  default_prompt: "Use $reusable-comments to implement a reusable comment feature with replies, pagination, image upload/preview, emoji insertion, collapsed reply threads, comment counts, and permissioned deletion."
